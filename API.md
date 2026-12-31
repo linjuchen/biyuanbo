@@ -1,6 +1,6 @@
 # biyuanbo PHP 扩展方法参考（API）
 
-> 扩展版本：`1.4.0`（常量 `BIYUANBO_VERSION`）  
+> 扩展版本：`1.4.1`（常量 `BIYUANBO_VERSION`）  
 > 加载方式：`extension=biyuanbo`，验证：`php --ri biyuanbo` 或 `php -m | grep biyuanbo`  
 > 导出总数：**47 个过程函数** + **主类 `Biyuanbo` 的 11 个静态方法** + **1 个常量**  
 > 源码依据：`biyuanbo.stub.php`、`biyuanbo_arginfo.h`、`biyuanbo.c`、`biyuanbo_pinyin.c`
@@ -217,7 +217,7 @@ function biyuanbo_pinyin_version(): string
 function biyuanbo_pinyin_info(): array
 ```
 
-- `biyuanbo_pinyin_version()`：返回扩展版本 `1.4.0`。
+- `biyuanbo_pinyin_version()`：返回扩展版本 `1.4.1`。
 - `biyuanbo_pinyin_info()`：返回 `version`、`loaded`、`data_file`；`loaded` 为真时还包含 `words`（73500）、`chars`（44116）、`surnames`（84）、`custom_words`、`polyphone_chars`、`polyphone_rules`、`simplified_to_traditional`、`traditional_to_simplified`、`data_size`。
 
 ### 2. 转换入口
@@ -347,7 +347,7 @@ function biyuanbo_isbn_info(): array                        // 内嵌数据集�
 
 ```php
 Biyuanbo::version(): string          // 同 biyuanbo_version()、biyuanbo_pinyin_version()
-BIYUANBO_VERSION                     // 值为 '1.4.0'
+BIYUANBO_VERSION                     // 值为 '1.4.1'
 ```
 
 词典默认内嵌于 `.so`/`.dll`（`php --ri biyuanbo` 显示 `(embedded)`），可在 `php.ini` 覆盖：

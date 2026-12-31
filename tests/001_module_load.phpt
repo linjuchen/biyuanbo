@@ -70,11 +70,11 @@ var_dump(str_contains($info, 'ISBN data loaded => yes'));
 ?>
 --EXPECT--
 bool(true)
-string(5) "1.4.0"
+string(5) "1.4.1"
 bool(true)
 int(47)
 int(47)
-string(5) "1.4.0"
+string(5) "1.4.1"
 bool(true)
 bool(true)
 bool(true)

@@ -573,7 +573,7 @@ namespace {
 
     function biyuanbo_pinyin_version(): string
     {
-        return '1.4.0-fallback';
+        return '1.4.1-fallback';
     }
 
     function biyuanbo_pinyin_info(): array

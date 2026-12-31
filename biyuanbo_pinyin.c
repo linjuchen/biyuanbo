@@ -22,6 +22,7 @@
 #include "php_ini.h"
 #include "ext/standard/info.h"
 #include "ext/spl/spl_exceptions.h"
+#include "Zend/zend_exceptions.h"
 #include "zend_smart_str.h"
 
 #include "php_biyuanbo.h"

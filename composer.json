@@ -1,6 +1,6 @@
 {
     "name": "linjuchen/biyuanbo",
-    "version": "1.4.0",
+    "version": "1.4.1",
     "description": "PHP C extension for Chinese ID card and vehicle plate validation, lunar calendar conversion, Chinese pinyin and ISBN",
     "type": "php-ext",
     "license": "MIT",

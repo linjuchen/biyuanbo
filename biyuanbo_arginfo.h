@@ -1,5 +1,5 @@
 /* This is a generated file, edit the .stub.php file instead.
- * Stub hash: auto-generated for biyuanbo 1.4.0
+ * Stub hash: auto-generated for biyuanbo 1.4.1
  */
 
 ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_biyuanbo_is_valid_id_card, 0, 1, _IS_BOOL, 0)

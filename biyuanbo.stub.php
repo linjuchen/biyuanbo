@@ -49,7 +49,7 @@ function biyuanbo_lunar_year_info(int $year): array|false {}
 
 function biyuanbo_jie_qi(int $year): array|false {}
 
-const BIYUANBO_VERSION = '1.4.0';
+const BIYUANBO_VERSION = '1.4.1';
 
 function biyuanbo_pinyin_version(): mixed {}
 

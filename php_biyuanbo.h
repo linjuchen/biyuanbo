@@ -12,7 +12,7 @@
 extern zend_module_entry biyuanbo_module_entry;
 #define phpext_biyuanbo_ptr &biyuanbo_module_entry
 
-#define PHP_BIYUANBO_VERSION "1.4.0"
+#define PHP_BIYUANBO_VERSION "1.4.1"
 #define PHP_BIYUANBO_EXTNAME "biyuanbo"
 
 #ifdef PHP_WIN32
