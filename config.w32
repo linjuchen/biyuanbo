@@ -1,0 +1,9 @@
+// config.w32 for biyuanbo
+// Enabled by default; use --disable-biyuanbo to opt out.
+ARG_ENABLE("biyuanbo", "Biyuanbo validator support (ID card, vehicle plate, etc.)", "yes");
+
+if (PHP_BIYUANBO != "no") {
+    EXTENSION("biyuanbo", "biyuanbo.c biyuanbo_data.c biyuanbo_lunar.c biyuanbo_lunar_data.c biyuanbo_pinyin.c biyuanbo_pinyin_data.c biyuanbo_isbn_data.c",
+              PHP_BIYUANBO_SHARED, "/DZEND_ENABLE_STATIC_TSRMLS_CACHE=1");
+    AC_DEFINE("HAVE_BIYUANBO", 1, "biyuanbo support enabled");
+}

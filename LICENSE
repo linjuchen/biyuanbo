@@ -1,0 +1,27 @@
+The MIT License (MIT)
+
+Copyright (c) 金小龙(jxlwqq) — upstream jxlwqq/id-validator data and validation rules
+Copyright (c) 2018 6tail — upstream 6tail/tyme4php (v1.5.4) and 6tail/lunar-php astronomical data and algorithms
+Copyright (c) overtrue — upstream overtrue/pinyin dictionary data and conversion rules (MIT)
+Copyright (c) tekintian — upstream tekintian/pinyin Unihan data and polyphone rules (MIT)
+Copyright (c) hanson — upstream hanson/chinese simplified/traditional mapping (MIT)
+Copyright (c) nicebooks — upstream nicebooks/isbn range data (MIT)
+Copyright (c) 2026 biyuanbo extension contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

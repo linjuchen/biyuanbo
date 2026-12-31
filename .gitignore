@@ -1,0 +1,45 @@
+# phpize / build artifacts
+/.libs/
+/Makefile
+/Makefile.fragments
+/Makefile.objects
+/configure
+/configure.ac
+/configure.js
+/config.log
+/config.nice
+/config.nice.bat
+/config.status
+/aclocal.m4
+/autom4te.cache/
+/build/
+/configure.bat
+/modules/
+/run-tests.php
+/x64/
+*.lo
+*.la
+*.obj
+*.dll
+*.so
+*.exp
+*.lib
+*.pdb
+*.sbr
+*.idb
+*.manifest
+*.res
+
+# Test artifacts
+/tests/*.diff
+/tests/*.exp
+/tests/*.log
+/tests/*.out
+/tests/*.sh
+/vendor/
+
+# IDE / OS
+/.idea/
+/.vscode/
+/.DS_Store
+/Thumbs.db

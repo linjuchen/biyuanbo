@@ -1,0 +1,29 @@
+biyuanbo PHP C extension
+Copyright 2026 linjuchen
+
+This product includes software and data derived from the following upstream
+projects, all licensed under the MIT License:
+
+1. jxlwqq/id-validator (https://github.com/jxlwqq/id-validator)
+   Copyright (c) 金小龙(jxlwqq) — ID card validation rules and address code data.
+
+2. 6tail/tyme4php (https://github.com/6tail/tyme4php) and 6tail/lunar-php
+   Copyright (c) 2018 6tail — astronomical algorithms, solar terms and lunar data.
+
+3. overtrue/pinyin (https://github.com/overtrue/pinyin)
+   Copyright (c) overtrue — pinyin dictionary data and conversion rules.
+
+4. tekintian/pinyin (https://github.com/tekintian/pinyin)
+   Copyright (c) tekintian — Unihan dictionary and polyphone rules.
+
+5. hanson/chinese (https://github.com/hanson/chinese)
+   Copyright (c) hanson — simplified/traditional Chinese mapping.
+
+6. nicebooks/isbn (https://github.com/nicebooks/isbn)
+   Copyright (c) nicebooks — ISBN range data and registration groups.
+
+This extension is a C rewrite and is not affiliated with the upstream authors.
+All upstream data is embedded into read-only C tables; no runtime external files
+are required.
+
+Licensed under the MIT License (see LICENSE).
